@@ -1,9 +1,11 @@
 {
-  "name": "@plutojl/lang-julia",
+  "name": "@exercism/codemirror-lang-julia",
   "version": "1.2.0",
-  "description": "Julia language support for the CodeMirror code editor",
+  "description": "Julia language support for the CodeMirror code editor, with autocompletion, as used on Exercism",
   "scripts": {
-    "prepare": "cm-buildhelper src/index.ts"
+    "prepare": "cm-buildhelper src/index.ts",
+    "test": "bun test .test.ts",
+    "base-names": "docker run --rm -v \"$PWD\":/w -w /w julia:1.13.3 julia scripts/base-names.jl"
   },
   "keywords": [
     "editor",
@@ -30,8 +32,9 @@
   "dependencies": {
     "@codemirror/autocomplete": "^6.10.2",
     "@codemirror/language": "^6.9.1",
-    "@lezer/common": "^1.1.0",
-    "@plutojl/lezer-julia": "^1.2.0"
+    "@codemirror/state": "^6.4.0",
+    "@exercism/lezer-julia": "file:../lezer-julia",
+    "@lezer/common": "^1.1.0"
   },
   "devDependencies": {
     "@codemirror/buildhelper": "^1.0.2",
@@ -41,6 +44,9 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/JuliaPluto/lang-julia.git"
+    "url": "https://github.com/exercism/lang-julia.git"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
