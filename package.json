@@ -44,7 +44,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/exercism/lang-julia.git"
+    "url": "git+https://github.com/exercism/codemirror-lang-julia.git"
   },
   "publishConfig": {
     "access": "public"
@@ -54,8 +54,8 @@
     "LICENSE",
     "README.md"
   ],
-  "homepage": "https://github.com/exercism/lang-julia#readme",
+  "homepage": "https://github.com/exercism/codemirror-lang-julia#readme",
   "bugs": {
-    "url": "https://github.com/exercism/lang-julia/issues"
+    "url": "https://github.com/exercism/codemirror-lang-julia/issues"
   }
 }
