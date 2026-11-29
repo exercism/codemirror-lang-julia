@@ -1,6 +1,6 @@
 {
   "name": "@exercism/codemirror-lang-julia",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Julia language support for the CodeMirror code editor, with autocompletion, as used on Exercism",
   "scripts": {
     "prepare": "cm-buildhelper src/index.ts",
