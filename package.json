@@ -1,6 +1,6 @@
 {
   "name": "@exercism/codemirror-lang-julia",
-  "version": "1.2.0",
+  "version": "1.0.0",
   "description": "Julia language support for the CodeMirror code editor, with autocompletion, as used on Exercism",
   "scripts": {
     "prepare": "cm-buildhelper src/index.ts",
@@ -33,7 +33,7 @@
     "@codemirror/autocomplete": "^6.10.2",
     "@codemirror/language": "^6.9.1",
     "@codemirror/state": "^6.4.0",
-    "@exercism/lezer-julia": "file:../lezer-julia",
+    "@exercism/lezer-julia": "^1.0.0",
     "@lezer/common": "^1.1.0"
   },
   "devDependencies": {
@@ -44,9 +44,18 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/exercism/lang-julia.git"
+    "url": "git+https://github.com/exercism/lang-julia.git"
   },
   "publishConfig": {
     "access": "public"
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md"
+  ],
+  "homepage": "https://github.com/exercism/lang-julia#readme",
+  "bugs": {
+    "url": "https://github.com/exercism/lang-julia/issues"
   }
 }

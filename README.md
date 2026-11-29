@@ -9,6 +9,14 @@ The grammar comes from `@exercism/lezer-julia`, Exercism's fork of [`@plutojl/le
 
 ## Usage
 
+To use it, install it from npm:
+
+```
+npm install @exercism/codemirror-lang-julia
+```
+
+Then add `julia()` to the editor's extensions:
+
 ```js
 import { julia } from "@exercism/codemirror-lang-julia";
 
@@ -38,6 +46,6 @@ The file holds each name, its kind and one signature line.
 
 ## Development
 
-To install dependencies, run `npm install`.
-To build the package, run `npm run prepare`.
+To install the dependencies and build the package, run `npm install`.
+To build it again after a change, run `npm run prepare`.
 To run the tests, run `bun test`. The tests need [Bun](https://bun.sh).
