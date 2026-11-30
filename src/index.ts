@@ -33,6 +33,7 @@ export {
 } from "./complete";
 
 export const juliaLanguage = LRLanguage.define({
+  name: "julia",
   parser: parser.configure({
     props: [
       indentNodeProp.add({

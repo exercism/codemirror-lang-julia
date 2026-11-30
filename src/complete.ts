@@ -5,10 +5,10 @@ import {
   Completion,
   CompletionContext,
   CompletionSource,
-  completeFromList,
   snippetCompletion as snip,
 } from "@codemirror/autocomplete";
 import { baseNames, stdlibNames, NameEntry } from "./base-names";
+import { completeWords } from "./complete-words";
 
 // KEYWORDS
 
@@ -466,7 +466,7 @@ export const memberCompletionSource: CompletionSource = (context) => {
   return { options: options as Completion[], from: match.from + dot + 1, validFor: /^@?[\p{L}\p{N}_!]*$/u };
 };
 
-const keywordSource = completeFromList(keywords.concat(snippets));
+const keywordSource = completeWords(keywords.concat(snippets));
 
 // Completion after a dot belongs to memberCompletionSource. A range such as
 // `1..` or a splat such as `xs...` doesn't count.
